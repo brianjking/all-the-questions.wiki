@@ -9,3 +9,6 @@
 
 ![Portion Screen Screenshot](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/osx/screen_capture.png)
 
+* How do I login to my RingCentral VoIP Phone?
+
+   * You can login with your phone number/extension and password at [RingCentral's website](https://service-officeathand.att.com/login/enter.html).
